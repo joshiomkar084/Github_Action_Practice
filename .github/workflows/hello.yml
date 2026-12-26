@@ -1,0 +1,24 @@
+# Workflow
+# Should have Name
+name: Hello
+
+#ON Tells when the workflow should run
+on:
+  workflow_dispatch:
+#Jobs
+#Should be inside the Workflow
+
+jobs: 
+  say-hello:
+    runs-on: ubantu-latest
+   
+    steps:
+      - name: say hello to everyone
+        run: echo "Hello Everyone"
+      
+
+  
+
+     
+   
+    
